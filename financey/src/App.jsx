@@ -6,4 +6,4 @@ const App = () => {
     <RouterProvider router={router}/>
   )
 }
-export default App
+export default App;
